@@ -141,7 +141,7 @@ footer a{color:#fff}
 <nav><div class="in">
   <a class="logo" href="#top">FLEX <b>Stretch</b></a>
   <div class="links"><a href="#prog">Програма</a><a href="#how">Як проходить</a><a href="#rev">Відгуки</a><a href="#faq">Питання</a></div>
-  <a class="btn" href="#buy">Купити · 49 zł</a>
+  <a class="btn" href="https://buy.stripe.com/6oU9ASev7216aALdM43ks00">Купити · 49 zł</a>
 </div></nav>
 
 <header class="band hero in" id="top">
@@ -150,7 +150,7 @@ footer a{color:#fff}
     <h1>Гнучке, сильне й розслаблене тіло за 15–20 хвилин удома</h1>
     <p>Онлайн-курс стретчингу FLEX Stretch від Соломії, тренерки студії Groove Space. Без підготовки, доступ назавжди.</p>
     <ul class="facts"><li>15 тренувань</li><li>розминка</li><li>6 МФР-практик</li><li>гайд PDF</li></ul>
-    <a class="btn" href="#buy">Купити курс за 49 zł</a>
+    <a class="btn" href="https://buy.stripe.com/6oU9ASev7216aALdM43ks00">Купити курс за 49 zł</a>
     <p class="note">Оплата BLIK, карткою або Przelewy24. Доступ до каналу одразу після оплати.</p>
   </div>
   <div class="ph"><img src="img/hero-lunge.jpg" alt="Соломія у глибокому випаді з дугою руки над головою" width="733" height="1100"></div>
@@ -246,7 +246,7 @@ footer a{color:#fff}
         <div><span>Курс FLEX Stretch · 49 zł</span><i class="p" style="width:8%"></i></div>
       </div>
       <p>Це приблизно 3 zł за тренування. Одне заняття в студії коштує 40 zł.</p>
-      <a class="btn" href="#" id="pay">Купити курс за 49 zł</a>
+      <a class="btn" href="https://buy.stripe.com/6oU9ASev7216aALdM43ks00" id="pay">Купити курс за 49 zł</a>
       <p class="note">Оплата BLIK, карткою або Przelewy24 через Stripe. Перед оплатою ви погоджуєтесь на миттєвий доступ до курсу.</p>
     </div>
     <img src="img/sofa-split.jpg" alt="Соломія у шпагаті на шкіряному дивані" width="733" height="1100" >
@@ -264,7 +264,7 @@ footer a{color:#fff}
   <div class="in">
     <h2>Почніть сьогодні: перше тренування займе 15 хвилин</h2>
     <p>15 тренувань, 6 МФР-практик і гайд. Доступ назавжди.</p>
-    <a class="btn pk" href="#buy">Купити курс за 49 zł</a>
+    <a class="btn pk" href="https://buy.stripe.com/6oU9ASev7216aALdM43ks00">Купити курс за 49 zł</a>
   </div>
 </section>
 
@@ -276,7 +276,7 @@ footer a{color:#fff}
   <a href="https://www.instagram.com/_.solomijka._/">Instagram: питання про курс</a>
 </div></footer>
 
-<div class="sticky"><a class="btn" href="#buy">Купити курс за 49 zł</a></div>
+<div class="sticky"><a class="btn" href="https://buy.stripe.com/6oU9ASev7216aALdM43ks00">Купити курс за 49 zł</a></div>
 
 <script>
 {
@@ -310,10 +310,7 @@ document.getElementById('faqs').innerHTML=faqs.map(([q,a])=>`<details><summary>$
 
 const st=document.querySelector('.sticky'),buy=document.getElementById('buy');
 const upd=()=>{const r=buy.getBoundingClientRect();st.classList.toggle('on',scrollY>650&&!(r.top<innerHeight&&r.bottom>0))};addEventListener('scroll',upd,{passive:true});upd();
-document.getElementById('pay').addEventListener('click',e=>{
-  e.preventDefault();
-  e.target.textContent='Оплату підключимо після реєстрації Stripe';
-});
+
 }
 </script>
 </body>
